@@ -1,0 +1,179 @@
+<!doctype html>
+<html lang="en" data-theme="light">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Portfolio | Mohammed Alorf</title>
+    <meta
+      name="description"
+      content="Personal portfolio for Mohammed Alorf, featuring project highlights and contact form."
+    />
+    <link rel="stylesheet" href="css/styles.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#main-content">Skip to content</a>
+
+    <header class="site-header" id="top">
+      <div class="container">
+        <div class="header-top">
+          <p class="site-name">Mohammed Alorf</p>
+          <button
+            id="theme-toggle"
+            class="theme-toggle"
+            type="button"
+            aria-label="Toggle dark and light theme"
+          >
+            Dark
+          </button>
+        </div>
+
+        <nav aria-label="Primary navigation" class="primary-nav">
+          <ul>
+            <li><a href="#about">About</a></li>
+            <li><a href="#projects">Projects</a></li>
+            <li><a href="#contact">Contact</a></li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+
+    <main id="main-content" class="container">
+      <section id="about" class="section about" aria-labelledby="about-title">
+        <h1 id="about-title">About Me</h1>
+        <p class="tagline">Turning ideas into responsive web applications.</p>
+        <p>
+          I’m Mohammed Alorf, a software engineering student who builds practical web applications with a focus on
+          clarity and usability. I enjoy turning requirements into clear, well-structured solutions. Here are a few
+          projects I’ve worked on.
+        </p>
+      </section>
+
+      <section id="projects" class="section" aria-labelledby="projects-title">
+        <h2 id="projects-title">Projects</h2>
+        <div class="project-grid">
+          <article class="project-card">
+            <img
+              class="project-image"
+              src="assets/images/ASU.jpeg"
+              alt="ASUsoccer dashboard showing tournament and team management cards"
+              loading="lazy"
+              decoding="async"
+              width="800"
+              height="450"
+            />
+            <div class="project-body">
+              <h3>ASUsoccer</h3>
+              <p>Soccer management web app for handling tournaments, teams, players, and match workflows.</p>
+              <div class="project-badges" aria-label="ASUsoccer technologies">
+                <span class="badge">PostgreSQL</span>
+                <span class="badge">HTML</span>
+                <span class="badge">CSS</span>
+                <span class="badge">JavaScript</span>
+              </div>
+              <div class="project-links">
+                <a href="https://github.com/mohammedalorf/ASUsoccer" target="_blank" rel="noopener noreferrer">View project</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="project-card">
+            <img
+              class="project-image"
+              src="assets/images/MyBooksReview.png"
+              alt="MyBooksReview interface with book cards and rating controls"
+              loading="lazy"
+              decoding="async"
+              width="800"
+              height="450"
+            />
+            <div class="project-body">
+              <h3>MyBooksReview</h3>
+              <p>Book review CRUD application built with Node.js and PostgreSQL for publishing user reviews.</p>
+              <div class="project-badges" aria-label="MyBooksReview technologies">
+                <span class="badge">Node.js</span>
+                <span class="badge">Express</span>
+                <span class="badge">EJS</span>
+                <span class="badge">PostgreSQL</span>
+                <span class="badge">REST API</span>
+              </div>
+              <div class="project-links">
+                <a href="https://github.com/mohammedalorf/MyBooksReview" target="_blank" rel="noopener noreferrer">View project</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="project-card">
+            <img
+              class="project-image"
+              src="assets/images/K-Park.png"
+              alt="K-Parking mobile prototype screen with mission statement and call-to-action"
+              loading="lazy"
+              decoding="async"
+              width="800"
+              height="450"
+            />
+            <div class="project-body">
+              <h3>K-Parking</h3>
+              <p>Campus parking concept prototype focused on clearer wayfinding and lower parking friction.</p>
+              <div class="project-badges" aria-label="K-Parking technologies">
+                <span class="badge">Figma</span>
+                <span class="badge">SRS Doc</span>
+              </div>
+              
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section id="contact" class="section" aria-labelledby="contact-title">
+        <h2 id="contact-title">Contact</h2>
+        <form id="contact-form" class="contact-form" novalidate>
+          <div class="form-group">
+            <label for="name">Name</label>
+            <input id="name" name="name" type="text" autocomplete="name" required />
+            <p class="error-message" id="name-error" aria-live="polite"></p>
+          </div>
+
+          <div class="form-group">
+            <label for="email">Email</label>
+            <input id="email" name="email" type="email" autocomplete="email" required />
+            <p class="error-message" id="email-error" aria-live="polite"></p>
+          </div>
+
+          <div class="form-group">
+            <label for="message">Message</label>
+            <textarea id="message" name="message" rows="5" required></textarea>
+            <p class="error-message" id="message-error" aria-live="polite"></p>
+          </div>
+
+          <button type="submit" class="submit-button">Send Message</button>
+          <p id="form-status" class="form-status" aria-live="polite"></p>
+        </form>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container">
+        <p>© <span id="current-year"></span> Mohammed Alorf. All rights reserved.</p>
+        <div class="social-links" aria-label="Social links">
+          <a href="https://www.linkedin.com/in/mohammed-alorf-391914275/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn" class="social-link">
+            <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+              <path
+                d="M6.9 8.3a2.1 2.1 0 1 1 0-4.2 2.1 2.1 0 0 1 0 4.2Zm-1.8 2h3.5V20H5.1v-9.7Zm5.6 0h3.4v1.4h.1c.5-.9 1.6-1.8 3.2-1.8 3.4 0 4 2.2 4 5.2V20h-3.5v-4.3c0-1 0-2.3-1.4-2.3s-1.6 1.1-1.6 2.2V20h-3.5v-9.7Z"
+              />
+            </svg>
+          </a>
+          <a href="https://github.com/mohammedalorf" target="_blank" rel="noopener noreferrer" aria-label="GitHub" class="social-link">
+            <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+              <path
+                d="M12 2.2a9.8 9.8 0 0 0-3.1 19.1c.5.1.7-.2.7-.5v-1.7c-2.8.6-3.4-1.2-3.4-1.2-.5-1.2-1.1-1.5-1.1-1.5-.9-.6.1-.6.1-.6 1 .1 1.6 1.1 1.6 1.1.9 1.5 2.4 1.1 3 .9.1-.6.4-1.1.7-1.3-2.2-.2-4.6-1.1-4.6-5 0-1.1.4-2 1.1-2.8-.1-.3-.5-1.3.1-2.8 0 0 .9-.3 2.9 1.1a10 10 0 0 1 5.2 0c2-1.4 2.9-1.1 2.9-1.1.6 1.5.2 2.5.1 2.8.7.8 1.1 1.7 1.1 2.8 0 3.9-2.4 4.8-4.7 5 .4.3.8 1 .8 2v2.9c0 .3.2.6.7.5A9.8 9.8 0 0 0 12 2.2Z"
+              />
+            </svg>
+          </a>
+        </div>
+      </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+  </body>
+</html>
